@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SELFIE (Schools Go Digital) — Resumo para Professores</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#121b2f;
+      --text:#e7ecf6;
+      --muted:#b7c3dd;
+      --line:#263455;
+      --accent:#6aa6ff;
+      --accent2:#7be0b2;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      background: radial-gradient(1200px 800px at 20% 10%, #1a2a55 0%, var(--bg) 55%) fixed;
+      color:var(--text);
+      line-height:1.55;
+    }
+    header{
+      padding:48px 18px 18px;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+    .tag{
+      display:inline-block;
+      padding:6px 10px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      color:var(--muted);
+      font-size:14px;
+      letter-spacing:.2px;
+      background: rgba(255,255,255,.03);
+    }
+    h1{
+      margin:14px 0 8px;
+      font-size: clamp(28px, 4vw, 40px);
+      line-height:1.15;
+      font-weight:650;
+    }
+    .subtitle{
+      margin:0;
+      color:var(--muted);
+      font-size: 16px;
+      max-width: 75ch;
+    }
+    main{
+      max-width:980px;
+      margin: 0 auto;
+      padding: 18px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+      margin-top: 18px;
+    }
+    .card{
+      grid-column: span 12;
+      background: rgba(18,27,47,.92);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 18px 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    @media (min-width: 900px){
+      .card.half{grid-column: span 6;}
+      .card.third{grid-column: span 4;}
+    }
+    h2{
+      margin: 0 0 10px;
+      font-size: 18px;
+      font-weight:650;
+      letter-spacing:.2px;
+    }
+    p{margin:0 0 10px; color:var(--text)}
+    ul{
+      margin: 0;
+      padding-left: 18px;
+      color:var(--text);
+    }
+    li{margin:6px 0}
+    .muted{color:var(--muted)}
+    .rule{
+      height:1px; background:var(--line);
+      margin:14px 0;
+    }
+    .pill{
+      display:inline-block;
+      padding:4px 10px;
+      border-radius:999px;
+      border:1px solid var(--line);
+      color:var(--muted);
+      font-size:13px;
+      margin: 0 8px 8px 0;
+      background: rgba(255,255,255,.02);
+    }
+    .callout{
+      border-left: 4px solid var(--accent);
+      padding: 10px 12px;
+      background: rgba(106,166,255,.08);
+      border-radius: 12px;
+      color: var(--text);
+    }
+    footer{
+      max-width:980px;
+      margin: 0 auto;
+      padding: 18px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    a{color: var(--accent2); text-decoration: none}
+    a:hover{text-decoration: underline}
+  </style>
+</head>
+
+<body>
+  <header>
+    <span class="tag">SELFIE · Schools Go Digital</span>
+    <h1>Resumo para apresentação aos professores</h1>
+    <p class="subtitle">
+      Esta página sintetiza o que é a SELFIE, para que serve, como funciona e o que a escola recebe no final.
+    </p>
+  </header>
+
+  <main>
+    <section class="grid">
+      <article class="card half">
+        <h2>O que é a SELFIE</h2>
+        <p>
+          A SELFIE é uma ferramenta gratuita e online, criada pela Comissão Europeia, que ajuda as escolas a
+          refletir sobre a forma como utilizam tecnologias digitais no ensino e na aprendizagem.
+        </p>
+        <div class="rule"></div>
+        <p class="muted">
+          SELFIE significa “Self-reflection on Effective Learning by Fostering the use of Innovative Educational technologies”.
+        </p>
+      </article>
+
+      <article class="card half">
+        <h2>Objetivo principal</h2>
+        <p>
+          Permitir uma autoavaliação colaborativa do uso do digital na escola, identificando pontos fortes e áreas
+          a melhorar, para apoiar decisões e um plano de ação com base em evidências.
+        </p>
+        <div class="rule"></div>
+        <div class="callout">
+          Participam dirigentes escolares, professores e alunos, para obter uma visão completa da escola.
+        </div>
+      </article>
+
+      <article class="card third">
+        <h2>Como funciona</h2>
+        <ul>
+          <li>Cada grupo responde a um questionário próprio (dirigentes, professores, alunos).</li>
+          <li>As respostas são recolhidas de forma agregada para produzir uma “fotografia” do momento.</li>
+          <li>No final, é gerado um relatório com resultados organizados e visualmente claros.</li>
+        </ul>
+      </article>
+
+      <article class="card third">
+        <h2>O que mede (exemplos)</h2>
+        <ul>
+          <li>Estratégia e liderança para o digital.</li>
+          <li>Práticas de ensino e aprendizagem com tecnologia.</li>
+          <li>Competências e desenvolvimento profissional.</li>
+          <li>Infraestrutura, equipamento e condições de uso.</li>
+          <li>Experiência dos alunos no uso do digital.</li>
+        </ul>
+        <div class="rule"></div>
+        <p class="muted">As dimensões concretas podem variar consoante a versão do questionário.</p>
+      </article>
+
+      <article class="card third">
+        <h2>O que a escola recebe</h2>
+        <ul>
+          <li>Relatório interativo com resultados e sínteses.</li>
+          <li>Base para discussão em conselho pedagógico, departamentos e equipas.</li>
+          <li>Indicadores úteis para orientar prioridades e ações de melhoria.</li>
+        </ul>
+      </article>
+
+      <article class="card half">
+        <h2>Privacidade e dados</h2>
+        <p>
+          As respostas são anónimas e apresentadas de forma agregada, com foco na reflexão e melhoria.
+          O relatório é para uso interno da escola, para apoiar decisões informadas.
+        </p>
+        <div class="rule"></div>
+        <span class="pill">anonimato</span>
+        <span class="pill">dados agregados</span>
+        <span class="pill">melhoria contínua</span>
+      </article>
+
+      <article class="card half">
+        <h2>Quem desenvolveu</h2>
+        <p>
+          A SELFIE foi desenvolvida pela Comissão Europeia, através do Joint Research Centre (JRC), com contributos
+          de especialistas e escolas de vários países europeus.
+        </p>
+        <div class="rule"></div>
+        <p class="muted">
+          Mais informação institucional: <a href="https://schools-go-digital.jrc.ec.europa.eu/about" target="_blank" rel="noopener">Schools Go Digital — About</a>
+        </p>
+      </article>
+
+      <article class="card">
+        <h2>Mensagem-chave para a apresentação</h2>
+        <p>
+          A SELFIE não é uma inspeção nem uma avaliação externa. É um instrumento de autoavaliação que ajuda a escola
+          a perceber onde está, o que está a funcionar e o que precisa de ser melhorado, com base nas perceções
+          de quem vive a escola todos os dias.
+        </p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Sugestão de uso: apresentar em 3 minutos (o que é, porquê, como funciona) e reservar mais 2–3 minutos para
+      explicar o calendário e o procedimento de resposta.
+    </p>
+  </footer>
+</body>
+</html>
